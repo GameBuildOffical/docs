@@ -8,6 +8,10 @@ new GameBuildSDK(options: GameBuildOptions)
 
 The instance exposes `blockchain`, `marketplace`, `ai`, `ad`, `asset`, `data`, `guild`, and `identity` modules.
 
+## `sdk.asset`
+
+The asset module provides API-backed multichain deployment and management plus an in-memory index for the current SDK instance. See [Multichain asset management](/assets/multichain) for the supported-chain matrix, limitations, and complete examples.
+
 ## `sdk.ad`
 
 | Method | Returns | Signature required | Description |

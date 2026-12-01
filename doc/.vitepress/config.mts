@@ -40,6 +40,12 @@ export default defineConfig({
         ]
       },
       {
+        text: 'Multichain Assets',
+        items: [
+          { text: 'Asset Management', link: '/assets/multichain' }
+        ]
+      },
+      {
         text: 'Reference',
         items: [
           { text: 'SDK API', link: '/api/sdk' },

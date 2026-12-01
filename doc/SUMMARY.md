@@ -9,6 +9,8 @@
   - [Fetch and display ads](adspace/ad-serving.md)
   - [Trade and rent ad spots](adspace/marketplace.md)
   - [Earnings and withdrawals](adspace/withdrawals.md)
+- Multichain assets
+  - [Asset management](assets/multichain.md)
 - Reference
   - [SDK API](api/sdk.md)
   - [Backend contract](backend-contract.md)
