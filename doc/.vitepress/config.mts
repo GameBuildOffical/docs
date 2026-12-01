@@ -9,7 +9,9 @@ export default defineConfig({
   base: process.env.DOCS_BASE || '/',
   head: [
     ['meta', { name: 'theme-color', content: '#1000aa' }],
-    ['link', { rel: 'icon', type: 'image/png', href: 'https://framerusercontent.com/images/5NrQqL9SSptppnwLStwcy6FsW2U.png' }]
+    ['link', { rel: 'icon', type: 'image/png', media: '(prefers-color-scheme: light)', href: 'https://framerusercontent.com/images/xzVC1dVdsKGzjRgB4ubHVPvlE.png' }],
+    ['link', { rel: 'icon', type: 'image/png', media: '(prefers-color-scheme: dark)', href: 'https://framerusercontent.com/images/TQg3uE8OzPZXMovcB7J2llXcs.png' }],
+    ['link', { rel: 'apple-touch-icon', href: 'https://framerusercontent.com/images/xzVC1dVdsKGzjRgB4ubHVPvlE.png' }]
   ],
   themeConfig: {
     logo: 'https://framerusercontent.com/images/5NrQqL9SSptppnwLStwcy6FsW2U.png',
